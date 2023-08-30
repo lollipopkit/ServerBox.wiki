@@ -1,1 +1,32 @@
-Welcome to the flutter_server_box wiki!
+English | [简体中文](主页)
+
+- [🎉 Welcome](#-welcome)
+- [📖 Intro](#-intro)
+  - [Long press](#long-press)
+  - [Edit settings in JSON](#edit-settings-in-json)
+  - [SSH Virtual Keys](#ssh-virtual-keys)
+
+## 🎉 Welcome
+There are a series of hidden features here, I hope you like it.
+
+## 📖 Intro
+
+### Long press
+In some views, long press can open more functions, for example:
+- Long press the server card on the home page to enter edit mode.
+- Long press the setting item in the drawer on the home page to enter JSON edit mode.
+- In the SSH terminal, long press and slide to select characters.
+
+### Edit settings in JSON
+First of all, hiding some settings is to keep the setting interface simple, and also to take into account the needs of a few people (highly customizable).
+Secondly, wrong settings may cause the App to fail to open, please make a backup.
+
+- Q: How to find it?
+- A: Just long press the setting item in the drawer on the home page to open it.
+- Q: Where to find the customizable settings?
+- A: You can find all of them in [/lib/data/store/setting.dart](https://github.com/lollipopkit/flutter_server_box/blob/main/lib/data/store/setting.dart), please note the type of each setting item.
+
+### SSH Virtual Keys
+You can find the option to edit the virtual keys in the settings page.
+- In it, you can turn on and off, and sort.
+- Some icons that may be unclear are also explained in it.
