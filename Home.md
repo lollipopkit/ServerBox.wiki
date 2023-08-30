@@ -26,6 +26,23 @@ Secondly, wrong settings may cause the App to fail to open, please make a backup
 - Q: Where to find the customizable settings?
 - A: You can find all of them in [/lib/data/store/setting.dart](https://github.com/lollipopkit/flutter_server_box/blob/main/lib/data/store/setting.dart), please note the type of each setting item.
 
+Example: `Turn on the old UI of server Tab page`
+- First find the place where the setting is defined in [/lib/data/store/setting.dart](https://github.com/lollipopkit/flutter_server_box/blob/main/lib/data/store/setting.dart).
+  ```dart
+  /// Discussion #146
+  late final serverTabUseOldUI = StoreProperty(
+    box,
+    'serverTabUseOldUI',
+    false,
+  );
+  ```
+  It can be found that the name of the setting item is `serverTabUseOldUI`, the type is `bool`, and the default value is `false`.
+- Add the following key-value pair to the JSON editor of the setting item and save it.
+  ```json
+  "serverTabUseOldUI": true
+  ```
+- Return to the server Tab page, wait a few seconds, and you will see the effect.
+
 ### SSH Virtual Keys
 You can find the option to edit the virtual keys in the settings page.
 - In it, you can turn on and off, and sort.
