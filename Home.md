@@ -25,6 +25,38 @@ Secondly, wrong settings may cause the App to fail to open, please make a backup
 - A: Just long press the setting item in the drawer on the home page to open it.
 - Q: Where to find the customizable settings?
 - A: You can find all of them in [/lib/data/store/setting.dart](https://github.com/lollipopkit/flutter_server_box/blob/main/lib/data/store/setting.dart), please note the type of each setting item.
+  There are some (because they may not be updated in time) available hidden settings below:
+  ```dart
+  /// Whether to display the old UI of the server Tab page
+  /// Default：false
+  late final serverTabUseOldUI = StoreProperty(
+    box,
+    'serverTabUseOldUI',
+    false,
+  );
+  /// Timeout for connecting to the server, etc. (seconds)
+  /// Default：5
+  late final timeout = StoreProperty(
+    box,
+    'timeOut',
+    5,
+  );
+  /// Whether to save/use history records (SFTP path, etc.)
+  /// Default：true
+  late final recordHistory = StoreProperty(
+    box,
+    'recordHistory',
+    true,
+  );
+  /// Text scaling factor
+  /// Default：1.0（100%）
+  /// Attention：the type is double
+  late final textFactor = StoreProperty(
+    box,
+    'textFactor',
+    1.0,
+  );
+  ```
 
 Example: `Turn on the old UI of server Tab page`
 - First find the place where the setting is defined in [/lib/data/store/setting.dart](https://github.com/lollipopkit/flutter_server_box/blob/main/lib/data/store/setting.dart).
