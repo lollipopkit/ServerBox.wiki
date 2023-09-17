@@ -2,6 +2,7 @@ English | [简体中文](主页)
 
 - [🎉 Welcome](#-welcome)
 - [📖 Intro](#-intro)
+  - [Home widget \& watchOS App](#home-widget--watchos-app)
   - [Long press](#long-press)
   - [Edit settings in JSON](#edit-settings-in-json)
   - [SSH Virtual Keys](#ssh-virtual-keys)
@@ -10,6 +11,11 @@ English | [简体中文](主页)
 There are a series of hidden features here, I hope you like it.
 
 ## 📖 Intro
+
+### Home widget & watchOS App
+Both the Home widget and the watchOS App need to configure ServerBox Monitor (because the environment of the two determines that they cannot use a "large amount" of memory, CPU, etc., and can only obtain simplified data provided by the server side through the network).
+
+See [ServerBox Monitor Wiki](https://github.com/lollipopkit/server_box_monitor/wiki/Home) for configuration methods.
 
 ### Long press
 In some views, long press can open more functions, for example:
