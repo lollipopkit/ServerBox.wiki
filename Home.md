@@ -1,6 +1,10 @@
 English | [简体中文](主页)
 
 - [🎉 Welcome](#-welcome)
+- [❓ QA](#-qa)
+  - [Some SSH cannot connect](#some-ssh-cannot-connect)
+  - [SSH Terminal Input](#ssh-terminal-input)
+  - [Android SSH terminal disconnection](#android-ssh-terminal-disconnection)
 - [📖 Intro](#-intro)
   - [Home widget \& watchOS App](#home-widget--watchos-app)
   - [Long press](#long-press)
@@ -8,7 +12,27 @@ English | [简体中文](主页)
   - [SSH Virtual Keys](#ssh-virtual-keys)
 
 ## 🎉 Welcome
-There are a series of hidden features here, I hope you like it.
+There are a series of QA & hidden features here, I hope you like it.
+
+## ❓ QA
+
+### Some SSH cannot connect
+- Currently only Unix-like systems are supported, e.g. Linux, macOS, Android (Termux), no Windows.
+- Check the SSH version, we recommend using the latest OpenSSH version.
+- If you really need to connect to a non-standard, older version of SSH, you can
+  1. change the version of the dependency `dartssh2` in `pubspec.yaml` in the root directory to `2.8.2`.
+  2. Run `flutter pub get`.
+  3. Recompile the App
+
+### SSH Terminal Input
+Due to the variety of input methods, it may be "partially" incompatible, you can switch to `visiblePassword` in `Settings - KeyboardType`.
+You can no longer input `Chinese/Japanese/...` after the above modification, but you can get a better experience.
+
+### Android SSH terminal disconnection
+There are serveral factors affecting this issue:
+- Whether or not the SSH Server has set a time to live
+- Whether the power saving optimization of ServerBox is disabled in the system settings.
+If none of the above factors are present, there is nothing I can do at the moment (non-native Android developer), I hope someone will contribute PR.
 
 ## 📖 Intro
 
