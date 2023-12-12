@@ -2,6 +2,7 @@ English | [简体中文](主页)
 
 - [🎉 Welcome](#-welcome)
 - [❓ QA](#-qa)
+  - [Compile yourself](#compile-yourself)
   - [Some SSH cannot connect](#some-ssh-cannot-connect)
   - [SSH Terminal Input](#ssh-terminal-input)
   - [Android SSH terminal disconnection](#android-ssh-terminal-disconnection)
@@ -12,17 +13,20 @@ English | [简体中文](主页)
   - [SSH Virtual Keys](#ssh-virtual-keys)
 
 ## 🎉 Welcome
-There are a series of QA & hidden features here, I hope you like it.
 
 ## ❓ QA
+
+### Compile yourself
+1. Clone the repository: `git clone https://github.com/lollipopkit/flutter_server_box`
+2. Install Flutter: [Tutorial](https://flutter.dev/docs/get-started/install)
+3. Compile:
+   - Windows: `flutter build windows`
+   - Linux: `flutter build linux`
+   - macOS: `flutter build macos`
 
 ### Some SSH cannot connect
 - Currently only Unix-like systems are supported, e.g. Linux, macOS, Android (Termux), no Windows.
 - Check the SSH version, we recommend using the latest OpenSSH version.
-- If you really need to connect to a non-standard, older version of SSH, you can
-  1. change the version of the dependency `dartssh2` in `pubspec.yaml` in the root directory to `2.8.2`.
-  2. Run `flutter pub get`.
-  3. Recompile the App
 
 ### SSH Terminal Input
 Due to the variety of input methods, it may be "partially" incompatible, you can switch to `visiblePassword` in `Settings - KeyboardType`.
