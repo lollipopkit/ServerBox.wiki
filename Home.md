@@ -36,6 +36,7 @@ You can no longer input `Chinese/Japanese/...` after the above modification, but
 There are serveral factors affecting this issue:
 - Whether or not the SSH Server has set a time to live
 - Whether the power saving optimization of ServerBox is disabled in the system settings.
+
 If none of the above factors are present, there is nothing I can do at the moment (non-native Android developer), I hope someone will contribute PR.
 
 ## 📖 Intro
@@ -47,7 +48,7 @@ See [ServerBox Monitor Wiki](https://github.com/lollipopkit/server_box_monitor/w
 
 ### Long press
 In some views, long press can open more functions, for example:
-- Long press the server card on the home page to enter edit mode.
+- Long press the server card on the home page, then you can suspend, shutdown, or edit the server.
 - Long press the setting item in the drawer on the home page to enter JSON edit mode.
 - In the SSH terminal, long press and slide to select characters.
 
