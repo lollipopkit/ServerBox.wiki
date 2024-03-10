@@ -2,6 +2,7 @@ English | [简体中文](主页)
 
 - [🎉 Welcome](#-welcome)
 - [❓ QA](#-qa)
+  - [Bulk import servers](#bulk-import-servers)
   - [Compile yourself](#compile-yourself)
   - [Some SSH cannot connect](#some-ssh-cannot-connect)
   - [SSH Terminal Input](#ssh-terminal-input)
@@ -15,6 +16,27 @@ English | [简体中文](主页)
 ## 🎉 Welcome
 
 ## ❓ QA
+
+### Bulk import servers
+The format of the imported file is as follows:
+```json
+[
+  {
+    "name": "Server1",
+    "ip": "exmaple.com",
+    "port": 22,
+    "user": "root",
+    "pwd": "password",
+    /// The name of the private key in App - Private Keys
+    "keyId": "",
+    "tags": ["tag1"],
+    "alterUrl": "root@192.168.1.1",
+    "autoConnect": false
+  }
+]
+```
+
+Then select the file in App - Backup - Bulk import servers.
 
 ### Compile yourself
 1. Clone the repository: `git clone https://github.com/lollipopkit/flutter_server_box`
