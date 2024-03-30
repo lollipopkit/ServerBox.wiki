@@ -35,14 +35,14 @@ For example:
 
 After setting this, you can see the output of the `Memory` command in the `Custom Commands` card on the server details page.
 
-**Special**: If your command name is `temperature`, for example:
+**Special**: If your command name is `server_card_top_right`, for example:
 ```json
 {
-  "temperature": "grep Tsensor /proc/msp/pm_cpu | awk '{print $4}'"
+  "server_card_top_right": "grep Tsensor /proc/msp/pm_cpu | awk '{print $4}'"
 }
 ```
 
-In this case, the output of the above command will be displayed as the temperature in the upper right corner of the server card on the home page.
+In this case, the top right corner of the home server card will display the output of the above command, thus implementing "custom temperature acquisition" (Issues #313).
 
 ### Bulk import servers
 The format of the imported file is as follows:
