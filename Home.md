@@ -2,6 +2,7 @@ English | [简体中文](主页)
 
 - [🎉 Welcome](#-welcome)
 - [❓ QA](#-qa)
+- [Custom Commands](#custom-commands)
   - [Bulk import servers](#bulk-import-servers)
   - [Compile yourself](#compile-yourself)
   - [Some SSH cannot connect](#some-ssh-cannot-connect)
@@ -16,6 +17,32 @@ English | [简体中文](主页)
 ## 🎉 Welcome
 
 ## ❓ QA
+
+## Custom Commands
+You can enter custom commands at the bottom of the server settings (in JSON format), the format is:
+```json
+{
+  "Command Name": "Command"
+}
+```
+
+For example:
+```json
+{
+  "Memory": "free -h"
+}
+```
+
+After setting this, you can see the output of the `Memory` command in the `Custom Commands` card on the server details page.
+
+**Special**: If your command name is `temperature`, for example:
+```json
+{
+  "temperature": "grep Tsensor /proc/msp/pm_cpu | awk '{print $4}'"
+}
+```
+
+In this case, the output of the above command will be displayed as the temperature in the upper right corner of the server card on the home page.
 
 ### Bulk import servers
 The format of the imported file is as follows:
