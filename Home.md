@@ -1,22 +1,12 @@
 English | [简体中文](主页)
 
-- [🎉 Welcome](#-welcome)
-- [❓ QA](#-qa)
-  - [Custom Commands](#custom-commands)
-  - [Bulk import servers](#bulk-import-servers)
-  - [Compile yourself](#compile-yourself)
-  - [Some SSH cannot connect](#some-ssh-cannot-connect)
-  - [SSH Terminal Input](#ssh-terminal-input)
-  - [Android SSH terminal disconnection](#android-ssh-terminal-disconnection)
-- [📖 Intro](#-intro)
-  - [Home widget \& watchOS App](#home-widget--watchos-app)
-  - [Long press](#long-press)
-  - [Edit settings in JSON](#edit-settings-in-json)
-  - [SSH Virtual Keys](#ssh-virtual-keys)
-
 ## 🎉 Welcome
 
 ## ❓ QA
+
+### Custom Logo
+You can find the option to customize the logo in the server **card** settings (the settings page for setting ssh host and user). Fill in the URL of the image in it:
+![Custom Logo](imgs/custom_logo.png)
 
 ### Custom Commands
 You can enter custom commands at the bottom of the server settings (in JSON format), the format is:
@@ -42,7 +32,7 @@ After setting this, you can see the output of the `Memory` command in the `Custo
 }
 ```
 
-In this case, the top right corner of the home server card will display the output of the above command, thus implementing "custom temperature acquisition" (Issues #313).
+In this case, the top right corner of the home server card will display the output of the above command, thus implementing "custom temperature acquisition" ([Issues #313](https://github.com/lollipopkit/flutter_server_box/issues/313)).
 
 ### Bulk import servers
 The format of the imported file is as follows:
