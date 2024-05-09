@@ -2,7 +2,7 @@ English | [简体中文](主页)
 
 - [🎉 Welcome](#-welcome)
 - [❓ QA](#-qa)
-- [Custom Commands](#custom-commands)
+  - [Custom Commands](#custom-commands)
   - [Bulk import servers](#bulk-import-servers)
   - [Compile yourself](#compile-yourself)
   - [Some SSH cannot connect](#some-ssh-cannot-connect)
@@ -18,7 +18,7 @@ English | [简体中文](主页)
 
 ## ❓ QA
 
-## Custom Commands
+### Custom Commands
 You can enter custom commands at the bottom of the server settings (in JSON format), the format is:
 ```json
 {
