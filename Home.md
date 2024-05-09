@@ -6,7 +6,11 @@ English | [简体中文](主页)
 
 ### Custom Logo
 You can find the option to customize the logo in the server **card** settings (the settings page for setting ssh host and user). Fill in the URL of the image in it:
+
 ![Custom Logo](imgs/custom_logo.png)
+
+If your URL contains `{DIST}`, ServerBox will automatically replace it with the current Linux distribution name (e.g. `debian`):
+`https://example.com/{DIST}.png` -> `https://example.com/debian.png`
 
 ### Custom Commands
 You can enter custom commands at the bottom of the server settings (in JSON format), the format is:
@@ -68,8 +72,8 @@ Then select the file in App - Backup - Bulk import servers.
 - Check the SSH version, we recommend using the latest OpenSSH version.
 
 ### SSH Terminal Input
-Due to the variety of input methods, it may be "partially" incompatible, you can switch to `visiblePassword` in `Settings - KeyboardType`.
-You can no longer input `Chinese/Japanese/...` after the above modification, but you can get a better experience.
+~~Due to the variety of input methods, it may be "partially" incompatible, you can switch to `visiblePassword` in `Settings - KeyboardType`.
+You can no longer input `Chinese/Japanese/...` after the above modification, but you can get a better experience.~~
 
 ### Android SSH terminal disconnection
 There are serveral factors affecting this issue:
