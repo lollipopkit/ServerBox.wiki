@@ -9,8 +9,12 @@ You can find the option to customize the logo in the server **card** settings (t
 
 ![Custom Logo](imgs/custom_logo.png)
 
-If your URL contains `{DIST}`, ServerBox will automatically replace it with the current Linux distribution name (e.g. `debian`):
-`https://example.com/{DIST}.png` -> `https://example.com/debian.png`
+If your URL contains `{DIST}`, ServerBox will automatically replace it with the current Linux distribution name (e.g. `debian`):  
+`https://example.com/{DIST}.png` -> `https://example.com/debian.png`  
+Possible values are: `debian,ubuntu,centos,fedora,opensuse,kali,wrt,armbian,arch,alpine,rocky,deepin` (this list may not be [up to date](https://github.com/lollipopkit/flutter_server_box/blob/main/lib/data/model/server/dist.dart))
+
+If it contains `{BRIGHT}`, ServerBox will automatically replace it with the current theme brightness (e.g. `light` / `dark`):  
+`https://example.com/{BRIGHT}.png` -> `https://example.com/light.png`  
 
 ### Custom Commands
 You can enter custom commands at the bottom of the server settings (in JSON format), the format is:
