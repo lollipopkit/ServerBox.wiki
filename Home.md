@@ -44,7 +44,7 @@ In this case, the top right corner of the home server card will display the outp
 
 ### Bulk import servers
 The format of the imported file is as follows:
-```json
+```jsonc
 [
   {
     "name": "Server1",
@@ -52,7 +52,7 @@ The format of the imported file is as follows:
     "port": 22,
     "user": "root",
     "pwd": "password",
-    /// The name of the private key in App - Private Keys
+    // The name of the private key in App - Private Keys
     "keyId": "",
     "tags": ["tag1"],
     "alterUrl": "root@192.168.1.1",
@@ -92,6 +92,45 @@ If none of the above factors are present, there is nothing I can do at the momen
 Both the Home widget and the watchOS App need to configure ServerBox Monitor (because the environment of the two determines that they cannot use a "large amount" of memory, CPU, etc., and can only obtain simplified data provided by the server side through the network).
 
 See [ServerBox Monitor Wiki](https://github.com/lollipopkit/server_box_monitor/wiki/Home) for configuration methods.
+
+After the configuration is complete, you can follow the steps below to add the widget and watchOS App.
+
+#### iOS Home Widget
+1. Add home widget
+2. Long press the widget and click `Edit Widget`
+3. Input `Url`，such as `https://server1.srvbox.example.com/status`
+   - Url must end with `/status`, this is the api for getting status
+   - Due to Apple's security policy, you must use https (except LAN IP)
+4. Go back to the home screen
+
+Attention:
+- You can repeat the above steps to add multiple widgets, each widget can use a different link, which can display the status of different servers.
+- Because of iOS restrictions, the fastest **auto** refresh rate is half an hour
+
+#### Android home widget
+1. Add home widget
+2. Remember the `ID` display on the widget
+3. Open the app settings page, click `Config home widget link`
+4. **(v1.0.930+)** Add a new key-value pair, the key is your ID, and the value is your link
+   - For example: ![Home widget config](imgs/android_home_widget_edit.png)
+5. Save
+6. Back to home screen, and click the widget to refresh.
+
+Attention：
+- You can repeat the above steps to add multiple widgets, each widget can use a different link, which can display the status of different servers.
+
+### watchOS App
+1. Open the settings page of iPhone app, click `iOS Settings` - `Watch app`
+2. Add `urls` to the json. The compelete json likes:
+   ```json
+   {
+       "urls": [
+           "https://server1.srvbox.example.com/status",
+           "https://server2.srvbox.example.com/status"
+       ]
+   }
+   ```
+3. Click `ok` button in the bottom right corner, wait for the watch app to refresh
 
 ### Long press
 In some views, long press can open more functions, for example:
