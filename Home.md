@@ -95,6 +95,12 @@ See [ServerBox Monitor Wiki](https://github.com/lollipopkit/server_box_monitor/w
 
 After the configuration is complete, you can follow the steps below to add the widget and watchOS App.
 
+#### iOS Push
+In order to use App push, you need to get a Token in the App, you can find it in the settings page of the App.
+
+**Attention**: **Self-compiled version** (non-AppStore version) cannot use the App push service provided by **this project**, you need to **modify** the source code of this project and compile it yourself, or build your own push service.
+
+
 #### iOS Home Widget
 1. Add home widget
 2. Long press the widget and click `Edit Widget`
