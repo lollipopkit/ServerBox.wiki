@@ -79,12 +79,11 @@ Then select the file in App - Backup - Bulk import servers.
 ~~Due to the variety of input methods, it may be "partially" incompatible, you can switch to `visiblePassword` in `Settings - KeyboardType`.
 You can no longer input `Chinese/Japanese/...` after the above modification, but you can get a better experience.~~
 
-### Android SSH terminal disconnection
+### SSH terminal disconnection
 There are serveral factors affecting this issue:
 - Whether or not the SSH Server has set a time to live
 - Whether the power saving optimization of ServerBox is disabled in the system settings.
 
-If none of the above factors are present, there is nothing I can do at the moment (non-native Android developer), I hope someone will contribute PR.
 
 ## 📖 Intro
 
