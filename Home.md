@@ -116,7 +116,7 @@ Attention:
 1. Add home widget
 2. Remember the `ID` display on the widget
 3. Open the app settings page, click `Config home widget link`
-4. **(v1.0.930+)** Add a new key-value pair, the key is your ID, and the value is your link
+4. Add a new key-value pair, the key is your ID, and the value is your link
    - For example: ![Home widget config](imgs/android_home_widget_edit.png)
 5. Save
 6. Back to home screen, and click the widget to refresh.
@@ -126,16 +126,10 @@ Attention：
 
 ### watchOS App
 1. Open the settings page of iPhone app, click `iOS Settings` - `Watch app`
-2. Add `urls` to the json. The compelete json likes:
-   ```json
-   {
-       "urls": [
-           "https://server1.srvbox.example.com/status",
-           "https://server2.srvbox.example.com/status"
-       ]
-   }
-   ```
-3. Click `ok` button in the bottom right corner, wait for the watch app to refresh
+2. Add a URL, e.g. `https://server1.srvbox.example.com/status`
+3. Click the `Save` button, wait for the watch app to refresh
+
+**Note**: After updating the configuration, it may take a few moments for the watchOS app to reflect the changes. If the app doesn't update immediately, try restarting the watch app or check that the URLs are accessible and properly formatted.
 
 ### Long press
 In some views, long press can open more functions, for example:
